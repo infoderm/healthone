@@ -75,10 +75,10 @@
     "lodash.mergewith": "^4.6.2"
   },
   "devDependencies": {
-    "@babel/cli": "8.1.4",
-    "@babel/core": "8.1.4",
-    "@babel/preset-env": "8.1.4",
-    "@babel/register": "8.1.2",
+    "@babel/cli": "8.1.5",
+    "@babel/core": "8.1.5",
+    "@babel/preset-env": "8.1.5",
+    "@babel/register": "8.1.5",
     "@commitlint/cli": "21.3.0",
     "@faker-js/faker": "^10.0.0",
     "@js-library/commitlint-config": "0.0.4",
