@@ -2898,10 +2898,10 @@ chalk@^6.0.1:
   resolved "https://registry.yarnpkg.com/chalk/-/chalk-6.0.1.tgz#077d4667ad6e608c9687782caed3d534d7f9abc3"
   integrity sha512-/Ce6KNm3vIbWdMlNna6RVIZ/ICQxnJxCicet5LBKK9ZffBkqzDw0xh9EiKSljdRtiIQ1S1z4YgcscUUGzNCWrA==
 
-chardet@2.2.1:
-  version "2.2.1"
-  resolved "https://registry.yarnpkg.com/chardet/-/chardet-2.2.1.tgz#1d8f8a858ad124a0d42828002903993898c19201"
-  integrity sha512-ItKNBi/dUYcWB6Ys3btYdzcHppP95pi73S10dz3IZeDiGb4Y/Lld1ZcUX0zDCRuSSvbCKc93hnll0KVv331zGA==
+chardet@2.2.2:
+  version "2.2.2"
+  resolved "https://registry.yarnpkg.com/chardet/-/chardet-2.2.2.tgz#0cc04e801a1d0bfc44b6546a32e8542b3d1b4eef"
+  integrity sha512-ILYW2ZVr90VO4vzm8H1/0lz3fR/gx3qzqa2lWLox/cCjbEppuNlhxay1E28O/QgB+yRmk+0UbagDRj8s3AkDLQ==
 
 chardet@^0.7.0:
   version "0.7.0"
